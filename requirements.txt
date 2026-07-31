@@ -1,0 +1,6 @@
+streamlit>=1.35
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+pypdf>=4.2
+google-generativeai>=0.7
+numpy>=1.26
